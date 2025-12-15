@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<head>
+<title>Дэбүт Түүх – BABYMONSTER</title>
+<style>
+body{
+    background:#111; 
+    color:#fff; 
+    font-family:Arial; 
+    margin:0;
+}
+header{
+    background:#ff4da6; 
+    padding:15px; 
+    font-size:22px; 
+    font-weight:bold;
+    text-align: center;
+}
+nav a{
+    color:white; 
+    margin-right:20px; 
+    text-decoration:none;
+}
+nav a:hover{
+    color: #ff4da6;
+    transition: 0.3s;
+}
+.container{
+    padding:30px;
+}
+img{
+    width:50%; 
+    border:4px solid #ff4da6; 
+    border-radius:8px;
+}
+.video1{
+    width: 45%;
+    height: auto;
+    float: right;
+    margin-top: 20px;
+    margin-right: 20px;
+    position: relative;
+}
+.more-btn{
+    background:#ff4da6;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    font-weight:bold;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:15px;
+}
+.more-info{
+    display:none;
+    margin-top:15px;
+    font-size:16px;
+    line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<header>ДЭБҮТ ТҮҮХ</header>
+
+<nav style="padding:15px;">
+    <a href="index.html">БУЦАХ >></a>
+</nav>
+
+<div class="container">
+    <h1>BABYMONSTER</h1>
+
+    <img src="debut.png">
+
+    <div class="video1">
+        <video controls>
+            <source src="debut.mp4" type="video/mp4">
+        </video>
+    </div>
+
+    <p style="font-size:17px; margin-top:20px;">
+        BABYMONSTER бол YG Entertainment-ийн 2023 онд дэбүт хийсэн охидын
+        хамтлаг бөгөөд тэд BLACKPINK-ийн дараах том төсөл байсан учраас
+        дуу, бүжиг, репп зэрэг бүх талын чадвараараа гарааны үеэсээ
+        дэлхий даяар танигдсан. Тус хамтлагийн анхны цомог
+        борлуулалтаараа шинэ дээд амжилт тогтоосныг агентлагийн зүгээс
+        мэдээллэж байсан.
+    </p>
+
+    <button class="more-btn" onclick="toggleMore()">Дэлгэрэнгүй</button>
+
+    <div id="moreInfo" class="more-info">
+        Хамтлагийн анхны EP “BABYMONSTER” нь албан ёсоор цацагдсан эхний долоо хоногтоо
+401,287 хувь борлогдож, K-pop охидын хамтлагуудын анхны цомгийн борлуулалтын түүхэнд шинэ дээд амжилт тогтоосон юм. Энэ амжилт нь хамтлаг дэбют хийсэн даруйдаа дэлхийн хөгжмийн зах зээлд ямар хүчтэй нөлөө үзүүлж байгааг харуулсан томоохон үзүүлэлт байв.
+
+Түүнчлэн тус EP-д багтсан дэбют дуу нь YouTube платформ дээр маш богино хугацаанд
+хэдэн арван сая хандалт авч, дэлхийн олон орны хөгжмийн чартуудын дээд байруудад бичигдсэн байна. Дууны клип нь гишүүдийн дуулах, бүжиглэх, реп хийх чадварыг бүрэн харуулсан төдийгүй өндөр түвшний продакшн, дүрслэлээрээ олон улсын үзэгчдийн анхаарлыг татсан юм.
+
+Эдгээр амжилтуудын үр дүнд BABYMONSTER хамтлаг нь дэбют хийсэн эхний жилдээ
+олон улсын фэнүүдийн өргөн хүрээтэй дэмжлэгийг авч, BLACKPINK-ийн дараах YG Entertainment-ийн хамгийн ирээдүйтэй охидын хамтлаг хэмээн нэрлэгдэх болсон байна.
+    </div>
+</div>
+
+<script>
+function toggleMore(){
+    const info = document.getElementById("moreInfo");
+    if(info.style.display === "none"){
+        info.style.display = "block";
+    }else{
+        info.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
